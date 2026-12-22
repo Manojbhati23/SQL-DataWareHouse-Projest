@@ -1,2 +1,79 @@
-# SQL-DataWareHouse-Projest
-Building a modern data Warehouse  with SQL server, including ETL Process, data modeling and data analytics
+# Data Warehouse and Analytics Project
+
+An end-to-end Data Warehouse and Analytics project focused on designing and implementing a scalable data warehouse using SQL Server. 
+The project demonstrates ETL processes, data modeling, data integration, and SQL-based reporting to transform raw data into valuable business insights
+
+## 🏗️ Data Architecture
+
+The data architecture for this project follows Medallion Architecture **Bronze**, **Silver**, and **Gold** layers:
+![Data Architecture](02_docs/data_architecture.png)
+
+1. **Bronze Layer**: Stores raw data as-is from the source systems. Data is ingested from CSV Files into SQL Server Database.
+2. **Silver Layer**: This layer includes data cleansing, standardization, and normalization processes to prepare data for analysis.
+3. **Gold Layer**: Houses business-ready data modeled into a star schema required for reporting and analytics.
+
+---
+## 📖 Project Overview
+
+In this project, you:
+
+1. **Design the architecture:** a modern data warehouse with three layers, bronze, silver and gold.
+2. **Build the ETL pipelines:** load the source files and move the data through the layers.
+3. **Model the data:** facts and dimensions, ready for reports.
+4. **Analyze it:** answer business questions with SQL.
+
+---
+
+## 🛠️ Important Links & Tools
+
+- **SQL Server and SSMS:** the setup guide in `00_setup` has the links and every step.
+- **[Git](https://github.com/):** a GitHub account, to save and share your project.
+- **[draw.io](https://www.drawio.com/):** to draw the architecture and the data model.
+- **[Notion template](https://www.notion.com/templates/sql-data-warehouse-project):** the project plan, ready to copy.
+
+
+---
+
+## 🚀 Project Requirements
+
+### Building the Data Warehouse (Data Engineering)
+
+#### Objective
+Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed decision-making.
+
+#### Specifications
+- **Data Sources**: Import data from two source systems (ERP and CRM) provided as CSV files.
+- **Data Quality**: Cleanse and resolve data quality issues prior to analysis.
+- **Integration**: Combine both sources into a single, user-friendly data model designed for analytical queries.
+- **Scope**: Focus on the latest dataset only; historization of data is not required.
+- **Documentation**: Provide clear documentation of the data model to support both business stakeholders and analytics teams.
+
+---
+
+### BI: Analytics & Reporting (Data Analysis)
+
+#### Objective
+Develop SQL-based analytics to deliver detailed insights into:
+- **Customer Behavior**
+- **Product Performance**
+- **Sales Trends**
+
+These insights empower stakeholders with key business metrics, enabling strategic decision-making.  
+
+For more details, refer to [02_docs/requirements.md](02_docs/requirements.md).
+
+---
+
+
+
+## 🤝 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/manoj-kumar-593436241) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/travelingwithcoding_23?gwpx=ZXcwM296aW92ZXB3) 
+
+## 🛡️ License
+
+[MIT](LICENSE). Use it, change it, share it, with attribution.
+
+## 🌟 About me
+
+Hi, I'm **Manoj Kumar** I'm a **SQL Developer** with nearly 3 years of experience working with databases and data. I'm aspiring to become a Data Engineer and actively looking for opportunities in this field. I'm building hands-on projects to strengthen my skills in SQL, Python, ETL, and Data Warehousing.
